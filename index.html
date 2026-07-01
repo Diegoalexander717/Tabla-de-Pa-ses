@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de Paises</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body class="bg-light">
+
+    <main class="container py-5">
+        <div class="card shadow">
+
+            <div class="card-header bg-primary text-white">
+                <h1 class="h4 mb-0">Listado de Países</h1>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">                        <thead class="table-dark">
+
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Continente</th>
+                            <th>Capital</th>
+                            <th>Extensión (km²)</th>
+                        </tr>
+                        </thead>
+
+                        <tbody id="tablaPaises">
+
+                        </tbody>
+                    </table>
+                    <section>
+                        <h2 class="fs-4 my-5 text-center">Agregar Nuevo País</h2>
+
+                        <div class="form-group my-4">
+                            <label class="form-label">Nombre del País</label>
+                            <input type="text" id="txtNombre" class="form-control">
+                        </div>
+                        <div class="form-group my-4">
+                            <label class="form-label">Continente</label>
+                            <input type="text" id="txtContinente" class="form-control">
+                        </div>
+
+                        <div class="form-group my-4">
+                            <label class="form-label">Capital</label>
+
+                            <input type="text" id="txtCapital" class="form-control">
+                        </div>
+
+                        <div class="form-group my-4">
+                            <label class="form-label">Extensión (km²)</label>
+                            <input type="number" id="txtExtension" class="form-control">
+                        </div>
+
+                        <button class="btn btn-success" id="btnAgregar"> Agregar País</button>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+     <script src="js/script.js"></script>
+</body>
+</html>
